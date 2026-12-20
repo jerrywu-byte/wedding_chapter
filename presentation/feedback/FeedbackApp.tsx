@@ -262,7 +262,7 @@ export default function FeedbackApp() {
         <section className="feedback-success-card" aria-live="polite">
           <div className="feedback-success-mark">✓</div>
           <p className="feedback-kicker">WEDDING CHAPTER</p>
-          <h1>謝謝您的回饋</h1>
+          <h1>謝謝您完成回饋</h1>
           <p>
             您的意見我們已經收到。
             <br />
@@ -270,6 +270,15 @@ export default function FeedbackApp() {
             <br />
             期待有機會陪你們一起完成屬於自己的婚禮。
           </p>
+          <div className="feedback-reward" role="note" aria-label="回訪禮">
+            <span>回訪禮</span>
+            <strong>哈根達斯冰淇淋 2 杯</strong>
+            <p>
+              請截圖保存此頁面
+              <br />
+              下次回訪新莊典華時出示截圖即可兌換
+            </p>
+          </div>
           <span>新莊典華</span>
         </section>
       </main>
