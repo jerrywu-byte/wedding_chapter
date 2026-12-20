@@ -471,11 +471,52 @@ button:focus-visible, input:focus-visible, textarea:focus-visible {
 }
 
 .feedback-reward > p {
-  margin: 10px 0 0;
+  margin: 12px 0 0;
   color: #695f58;
   font-size: 13px;
   line-height: 1.8;
 }
+
+.feedback-reward-serial {
+  margin: 16px auto 0;
+  padding: 11px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid rgba(128, 103, 70, .24);
+  border-radius: 12px;
+  background: rgba(255, 253, 248, .78);
+}
+
+.feedback-reward-serial > span {
+  color: var(--feedback-muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+
+.feedback-reward-serial > strong {
+  color: var(--feedback-ink);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+.feedback-reward-terms {
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid rgba(128, 103, 70, .18);
+}
+
+.feedback-reward-terms > p {
+  margin: 0;
+  color: #756a62;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.feedback-reward-terms > p + p { margin-top: 4px; }
 
 .feedback-success-card > span {
   margin-top: 28px;

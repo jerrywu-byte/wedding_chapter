@@ -5,6 +5,7 @@ export type FeedbackContext = {
   status: "PENDING" | "COMPLETED";
   eventDate: string;
   coupleName: string;
+  serialNumber: string;
 };
 
 export type FeedbackSubmitResult = {
