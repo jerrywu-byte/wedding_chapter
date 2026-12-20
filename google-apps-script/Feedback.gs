@@ -190,6 +190,7 @@ function getFeedbackContext_(payload) {
     success: true,
     status: invite.status || 'PENDING',
     eventDate: feedbackFormatDate_(invite.eventDate),
+    serialNumber: invite.serialNumber,
     coupleName: [submission.partner1Name, submission.partner2Name]
       .filter(Boolean)
       .join(' × '),

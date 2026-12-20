@@ -273,11 +273,23 @@ export default function FeedbackApp() {
           <div className="feedback-reward" role="note" aria-label="回訪禮">
             <span>回訪禮</span>
             <strong>哈根達斯冰淇淋 2 杯</strong>
+            {context?.serialNumber ? (
+              <div className="feedback-reward-serial">
+                <span>訪客編號</span>
+                <strong>{context.serialNumber}</strong>
+              </div>
+            ) : null}
             <p>
               請截圖保存此頁面
               <br />
               下次回訪新莊典華時出示截圖即可兌換
             </p>
+            <div className="feedback-reward-terms">
+              <p>
+                本招待券限賞廳新人本人兌換，每組限領一次，轉傳、翻拍或重複使用無效。
+              </p>
+              <p>兌換時請提供主要聯絡人手機末三碼供現場核對。</p>
+            </div>
           </div>
           <span>新莊典華</span>
         </section>
